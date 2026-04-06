@@ -7,15 +7,15 @@ from typing import ClassVar as _ClassVar, Optional as _Optional
 DESCRIPTOR: _descriptor.FileDescriptor
 
 class APIClassifierRequest(_message.Message):
-    __slots__ = ()
+    __slots__ = ("API",)
     API_FIELD_NUMBER: _ClassVar[int]
     API: _containers.RepeatedScalarFieldContainer[str]
     def __init__(self, API: _Optional[_Iterable[str]] = ...) -> None: ...
 
 class APIClassifierResponse(_message.Message):
-    __slots__ = ()
+    __slots__ = ("APIs",)
     class APIsEntry(_message.Message):
-        __slots__ = ()
+        __slots__ = ("key", "value")
         KEY_FIELD_NUMBER: _ClassVar[int]
         VALUE_FIELD_NUMBER: _ClassVar[int]
         key: str

@@ -47,8 +47,8 @@ message APIEvent {
   Response response = 6;
   string protocol = 7;
 
-  // End-to-end observed latency in nanoseconds.
-  uint64 latency_ns = 8;
+  // End-to-end observed latency in milliseconds.
+  uint32 latency_ms = 8;
 }
 
 message Metadata {
